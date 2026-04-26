@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rovo AI Workflow Adoption Engine - Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-top-row">
+          <h1>Account Insights Dashboard</h1>
+          <button id="new-search-btn" type="button" class="secondary">New Search</button>
+        </div>
+        <p>Review AI workflow usage and identify the best rollout path for this account.</p>
+        <p class="account-chip">Account: <strong id="dashboard-account-name">-</strong></p>
+      </header>
+
+      <main class="dashboard">
+        <section aria-labelledby="kpi-heading">
+          <div class="section-heading">
+            <h2 id="kpi-heading">KPI Cards</h2>
+          </div>
+          <div class="grid grid-3" id="kpi-cards"></div>
+        </section>
+
+        <section aria-labelledby="workflow-heading">
+          <div class="section-heading">
+            <h2 id="workflow-heading">Top Detected Workflows</h2>
+            <p class="muted">Click a workflow to open its rollout plan and context doc.</p>
+          </div>
+          <div class="grid grid-3" id="workflow-list"></div>
+        </section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

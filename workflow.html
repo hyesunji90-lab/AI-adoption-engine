@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rovo AI Workflow Adoption Engine - Workflow Details</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-top-row">
+          <h1>Workflow Rollout Plan</h1>
+          <div class="hero-actions">
+            <button id="back-to-dashboard-btn" type="button" class="secondary">Back to Dashboard</button>
+            <button id="new-search-btn" type="button" class="secondary">New Search</button>
+          </div>
+        </div>
+        <p class="account-chip">Account: <strong id="workflow-account-name">-</strong></p>
+        <p class="account-chip">Workflow: <strong id="workflow-name">-</strong></p>
+      </header>
+
+      <main class="dashboard">
+        <section aria-labelledby="matched-rollout-heading">
+          <div class="section-heading">
+            <h2 id="matched-rollout-heading">Matched Rollout Plan</h2>
+          </div>
+          <div class="card rollout-card rollout-detail">
+            <ul class="rollout-list" id="rollout-plan-list"></ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="context-doc-heading">
+          <div class="section-heading section-heading-row">
+            <h2 id="context-doc-heading">Context Doc</h2>
+            <button id="download-context-pdf-btn" type="button">Download Context Doc (PDF)</button>
+          </div>
+          <div class="card context-panel">
+            <article id="context-doc-content"></article>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

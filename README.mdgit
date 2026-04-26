@@ -1,0 +1,1 @@
+# AI-adoption-engine initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/hyesunji90-lab/AI-adoption-engine.gitgit push -u origin main

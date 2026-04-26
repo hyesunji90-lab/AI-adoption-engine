@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rovo AI Workflow Adoption Engine</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <section class="landing-page">
+        <div class="landing-card">
+          <h1>Rovo AI Workflow Adoption Engine</h1>
+          <p>Search an account to generate AI workflow adoption insights.</p>
+          <form id="account-form" class="account-form">
+            <label for="account-name" class="visually-hidden">Account Name</label>
+            <input
+              id="account-name"
+              name="accountName"
+              type="text"
+              placeholder="Enter account name (e.g., Acme Corp)"
+              autocomplete="off"
+              required
+            />
+            <button type="submit">Analyze Account</button>
+          </form>
+          <p id="landing-message" class="landing-message" role="status"></p>
+        </div>
+      </section>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
